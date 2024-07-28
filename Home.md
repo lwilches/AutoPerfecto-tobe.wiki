@@ -1,4 +1,4 @@
-# MISW4410-2024-13 - Modernización de software
+# MISW4410-2024-13 - Modernización de Software
 
 | Proyecto    | G15_202413 - Proyecto modernización  |
 |-------------|--------------------------------------|
