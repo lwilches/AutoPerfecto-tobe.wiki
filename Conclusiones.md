@@ -1,4 +1,4 @@
-### 3. CONCLUSIONES
+### 3. Conclusiones
 En la entrega final del proyecto de modernización de software, hemos logrado cumplir con los objetivos planteados inicialmente, diseñando la arquitectura TOBE y llevando a cabo un experimento de modernización enfocado en dos requisitos clave: la seguridad del sistema y la exposición de funcionalidades a través de microservicios. A continuación, se resumen las principales conclusiones obtenidas:
 
 #### 3.1 Diseño de la arquitectura TOBE
