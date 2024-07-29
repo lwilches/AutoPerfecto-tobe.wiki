@@ -120,11 +120,11 @@ Los desarrolladores responsables de la modernización del software y los usuario
 Arquitectura TOBE:
 La nueva arquitectura propuesta para la aplicación AutoPerfecto se basa en un enfoque de microservicios, lo que permitirá mejorar la modularidad, escalabilidad y mantenibilidad del sistema. A continuación, se detallan los principales componentes y su diseño:
 
-**1. Frontend:**
+1. Frontend:
 * Tecnología: PyQt5
 * Descripción: El frontend seguirá utilizando PyQt5 para mantener la interfaz de usuario actual, permitiendo la interacción con los microservicios a través de llamadas a APIs.
 
-**2. Backend:**
+2. Backend:
 * Tecnología: Flask
 * Descripción: El backend se ha rediseñado para utilizar Flask, un framework ligero para el desarrollo de aplicaciones web en Python. Cada funcionalidad principal de AutoPerfecto (gestión de vehículos, registro de gastos, generación de reportes) se expondrá como un microservicio independiente.
 * Microservicios Principales:
@@ -133,11 +133,11 @@ La nueva arquitectura propuesta para la aplicación AutoPerfecto se basa en un e
   - Servicio de registro de gastos: Gestiona el seguimiento y registro de los gastos asociados a los vehículos.
   - Servicio de reportes: Genera reportes detallados basados en la información de vehículos y gastos.
 
-**3. Bases de datos:**
+3. Bases de datos:
 * Tecnología: PostgreSQL
 * Descripción: La base de datos se migrará a PostgreSQL, alojada en una instancia de Amazon RDS. Se utilizarán dos bases de datos separadas: una para la gestión de usuarios y otra para los datos de los microservicios.
 
-**4. Infraestructura de nube:**
+4. Infraestructura de nube:
 * Proveedor: Amazon Web Services (AWS)
 * Componentes:
   - Instancias EC2: Se utilizarán instancias t2.micro para desplegar los microservicios.
@@ -149,10 +149,10 @@ Se estima que el esfuerzo necesario para aplicar los requisitos es de 12 horas h
 
 Para estimar el esfuerzo necesario para la modernización de los requisitos seleccionados y otras tareas asociadas, se ha utilizado la técnica de puntos de historia. Esta unidad de medida se escogió debido a su eficacia en proyectos ágiles, permitiendo una evaluación más precisa de la complejidad y el esfuerzo relativo de las tareas. 
 
-**Justificación de la técnica de puntos de historia:**
+Justificación de la técnica de puntos de historia:
 La elección de puntos de historia se basa en su capacidad para ofrecer una estimación relativa y colaborativa del esfuerzo requerido. A diferencia de las estimaciones en horas, los puntos de historia permiten al equipo considerar tanto la complejidad técnica como las incertidumbres, ofreciendo una visión más completa del trabajo a realizar.
 
-**Técnicas ágiles preferidas para estimar:**
+Técnicas ágiles preferidas para estimar:
 1. Analogía:
   * Preferencia: Esta técnica se prefiere debido a su simplicidad y efectividad. Comparar tareas nuevas con tareas previamente completadas ayuda a proporcionar una base de referencia sólida.
   * Razón: Permite aprovechar la experiencia previa del equipo y aplicar ese conocimiento a nuevas tareas, mejorando la precisión de las estimaciones.
@@ -165,7 +165,7 @@ La elección de puntos de historia se basa en su capacidad para ofrecer una esti
   * Preferencia: Esta técnica se usa para dividir tareas grandes en subtareas más manejables.
   * Razón: Facilita una estimación más precisa al abordar cada componente por separado y luego sumar los esfuerzos necesarios.
 
-**Clasificación de funciones en términos de "datos" y "transacciones"**
+Clasificación de funciones en términos de "datos" y "transacciones"
 1. Ventajas:
   * Claridad: Permite una comprensión clara de las necesidades de almacenamiento de datos y las operaciones que se deben realizar.
   * Focalización: Ayuda a identificar qué partes del sistema requieren más atención en términos de rendimiento y seguridad.
@@ -175,7 +175,7 @@ La elección de puntos de historia se basa en su capacidad para ofrecer una esti
   * Fragmentación: Puede llevar a una visión fragmentada del sistema si no se maneja adecuadamente, dificultando la integración de las estimaciones.
   * Complejidad: La clasificación y estimación pueden volverse complejas para sistemas con interacciones intensas entre datos y transacciones.
 
-**Resumen de esfuerzo:**
+Resumen de esfuerzo:
 * Total de puntos de historia: 22
 * Duración estimada: 12 horas hombre
 * Equipo involucrado: 1 desarrollador senior, 3 desarrolladores junior
@@ -196,3 +196,16 @@ Sí, la arquitectura TO-BE y su implementación hacen que la modernización de A
 * Desviación en seguridad: Inicialmente se subestimó la complejidad de la implementación del sistema de autenticación. La integración de medidas de seguridad adicionales para proteger contra amenazas avanzadas tomó más tiempo del previsto.
 
 * Recomendación: Se recomienda mantener un monitoreo continuo del sistema y realizar pruebas periódicas de seguridad para asegurar que las mejoras implementadas sigan cumpliendo con los requisitos de negocio. Además, explorar la posibilidad de implementar autenticación multifactor (MFA) para aumentar aún más la seguridad.
+
+##### 2.3.4 Esfuerzo real
+Total de Horas:
+* Estimado: 12 horas hombre
+* Real: 17 horas hombre
+
+##### 2.3.5 Explicación de desviaciones:
+* Configuración de infraestructura y despliegue: Los problemas iniciales con permisos en AWS y las dependencias en la configuración de la API contribuyeron a un esfuerzo adicional de 2 horas.
+
+* Autenticación de usuario: La implementación de medidas de seguridad adicionales para proteger contra amenazas avanzadas tomó 2 horas adicionales.
+* Test de herramienta: La configuración de la herramienta ThousandEyes requirió ajustes adicionales, aumentando el esfuerzo en 1 hora.
+
+La modernización de AutoPerfecto ha demostrado ser técnicamente viable y ha proporcionado mejoras significativas en seguridad, disponibilidad y escalabilidad. Aunque hubo desviaciones menores en algunas tareas, estas fueron abordadas y superadas, asegurando el éxito del proyecto. Se recomienda continuar con el monitoreo y las pruebas periódicas para mantener y mejorar los estándares alcanzados.
