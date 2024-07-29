@@ -22,8 +22,8 @@ A continuación, se describen los desafíos y limitaciones de arquitectura que s
 
 A continuación, se muestran los diagramas de funcional y de despliegue TOBE para la modernización de AutoPerfecto.
 
-![Figura 2. Diagrama Funcional TOBE](https://github.com/user-attachments/assets/94c4cd0d-4950-491e-8b54-ca271b6b9ddf)
-![Figura 3. Diagrama Despliegue TOBE](https://github.com/user-attachments/assets/600b55ac-750a-45ff-81a9-567a1fae437e)
+![Figura 2. DiagramaMultiDimensional-Diagrama Funcional](https://github.com/user-attachments/assets/31213613-e09d-4409-a575-6e773cd7ef17)
+![Figura 3. DiagramaMultiDimensional-Diagrama-Despliegue](https://github.com/user-attachments/assets/d5a50e64-20c9-419e-be2b-89b64b8ae317)
 
 #### 2.2 Realizar el experimento
 A continuación, se describen los pasos y consideraciones para el experimento, empezando por la etapa pre experimento y post experimento.
