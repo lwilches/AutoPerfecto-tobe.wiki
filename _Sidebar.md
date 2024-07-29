@@ -1,8 +1,8 @@
 #### [1. Introducción](Introduccion)
 ---
-#### [2. Resultados](Resultados#Diseñar-la-arquitectura-de-destino)
-##### [2.1 Diseñar la arquitectura de destino](https://github.com/lwilches/AutoPerfecto-tobe/wiki/Resultados)
-##### 2.2 Realizar el experimento
+#### [2. Resultados](Resultados#)
+##### [2.1 Diseñar la arquitectura de destino](Resultados#Diseñar-la-arquitectura-de-destino)
+##### [2.2 Realizar el experimento](Resultados#Realizar-el-experimento)
 ##### 2.3 Post-experimento
 ---
 #### 3. Conclusiones
