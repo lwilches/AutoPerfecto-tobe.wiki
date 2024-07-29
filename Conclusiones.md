@@ -1,7 +1,7 @@
 ### 3. CONCLUSIONES
 En la entrega final del proyecto de modernización de software, hemos logrado cumplir con los objetivos planteados inicialmente, diseñando la arquitectura TOBE y llevando a cabo un experimento de modernización enfocado en dos requisitos clave: la seguridad del sistema y la exposición de funcionalidades a través de microservicios. A continuación, se resumen las principales conclusiones obtenidas:
 
-#### 3.1 	Diseño de la arquitectura TOBE
+#### Diseño de la arquitectura TOBE
 * La arquitectura monolítica de la aplicación AutoPerfecto fue transformada a una arquitectura basada en microservicios utilizando Flask, con PostgreSQL como motor de base de datos.
 
 * Se migró la infraestructura de la base de datos y el backend a la nube, utilizando instancias de AWS EC2 y RDS, lo cual mejoró significativamente la disponibilidad, escalabilidad y seguridad del sistema.
