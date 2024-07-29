@@ -23,7 +23,7 @@ A continuación, se muestran los diagramas de funcional y de despliegue TOBE par
 ![Figura 2. Diagrama Funcional TOBE](https://github.com/user-attachments/assets/94c4cd0d-4950-491e-8b54-ca271b6b9ddf)
 ![Figura 3. Diagrama Despliegue TOBE](https://github.com/user-attachments/assets/600b55ac-750a-45ff-81a9-567a1fae437e)
 
-#### 22 Realizar el experimento
+#### Realizar el experimento
 A continuación, se describen los pasos y consideraciones para el experimento, empezando por la etapa pre experimento y post experimento.
 
 ##### 2.2.1 Propósito:
