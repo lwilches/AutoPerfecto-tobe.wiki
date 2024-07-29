@@ -23,4 +23,19 @@ A continuación, se muestran los diagramas de funcional y de despliegue TOBE par
 ![Figura 2. Diagrama Funcional TOBE](https://github.com/user-attachments/assets/94c4cd0d-4950-491e-8b54-ca271b6b9ddf)
 ![Figura 3. Diagrama Despliegue TOBE](https://github.com/user-attachments/assets/600b55ac-750a-45ff-81a9-567a1fae437e)
 
+#### 2.2 Realizar el experimento
+A continuación, se describen los pasos y consideraciones para el experimento, empezando por la etapa pre experimento y post experimento.
+
+##### 2.2.1 Propósito:
+La intención del experimento es validar la arquitectura TOBE propuesta para la aplicación AutoPerfecto, la cual está diseñada e implementada como monolito y proyectada para ser instalada en la computadora del usuario final. Los principales objetivos de la modernización son mejorar la seguridad de las cuentas y el control de acceso a los datos, así como migrar las bases de datos y el backend de la aplicación a la nube para optimizar su rendimiento y permitir a los usuarios acceder a su información desde diferentes dispositivos. Asimismo, se busca incrementar la disponibilidad y la escalabilidad del sistema.
+
+##### 2.2.2 Requisitos:
+1. El primer requisito está relacionado con la seguridad del sistema, esto debido a que AutoPerfecto no cuenta con ninguna infraestructura y componente de software de la aplicación para garantizar la seguridad de los datos, por lo que cualquier persona con acceso al equipo donde se instale la aplicación puede acceder a la información y editarla, sin ningún tipo de autenticación y log de acceso a los datos. Por lo tanto, la implementación de un login tiene una alta prioridad para el negocio.
+
+2. El segundo requisito es exponer las funcionalidades de la aplicación en microservicios, los cuales serán consumidos por medio de APIs, permitiendo así desacoplar el BackEnd y dar acceso a las funcionalidades e información desde cualquier dispositivo con la aplicación.
+
+##### 2.2.3 Descripción:
+Tecnologías/Frameworks. Para la aplicación modernizada se usará Flask para exponer las funcionalidades de los microservicios, los cuales mantendrán usando Python. La base de datos se cambiará a PostgreSQL y el frontend mantendrá su estructura con PYQT5
+	
+Mapeos, ejemplos e infraestructura. A continuación, se muestra el mapeo de los componentes entre el sistema legado y el modernizado.
 
