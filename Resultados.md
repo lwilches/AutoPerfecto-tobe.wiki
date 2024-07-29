@@ -38,4 +38,4 @@ La intención del experimento es validar la arquitectura TOBE propuesta para la 
 Tecnologías/Frameworks. Para la aplicación modernizada se usará Flask para exponer las funcionalidades de los microservicios, los cuales mantendrán usando Python. La base de datos se cambiará a PostgreSQL y el frontend mantendrá su estructura con PYQT5
 	
 Mapeos, ejemplos e infraestructura. A continuación, se muestra el mapeo de los componentes entre el sistema legado y el modernizado.
-
+![Figura 4. Mapeo de los componentes entre el sistema legado y el modernizado.](https://github.com/user-attachments/assets/e9beec46-03a4-4172-b633-05fa98ef4670)
