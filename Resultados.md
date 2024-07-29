@@ -6,6 +6,7 @@ La aplicación para modernizar “AutoPerfecto” es un software legado monolít
 · Capa de Datos: Utiliza SQLite como motor de base de datos, adecuado para aplicaciones de tamaño mediano con requisitos de base de datos embebida. 
 
 La arquitectura ASIS del software legado se muestra a continuación y se compone de las 3 capas descritas con anterioridad, desplegadas en un único dispositivo.
+
 ![Figura 1. Diagrama de Componentes ASIS](https://github.com/user-attachments/assets/2f335fa1-b79e-4a7a-b8e5-d9cd421e467e)
 
 La aplicación de AutoPerfecto incluye las siguientes funcionalidades: 
@@ -20,6 +21,7 @@ A continuación, se describen los desafíos y limitaciones de arquitectura que s
 * Falta de seguridad para el acceso a datos
 
 A continuación, se muestran los diagramas de funcional y de despliegue TOBE para la modernización de AutoPerfecto.
+
 ![Figura 2. Diagrama Funcional TOBE](https://github.com/user-attachments/assets/94c4cd0d-4950-491e-8b54-ca271b6b9ddf)
 ![Figura 3. Diagrama Despliegue TOBE](https://github.com/user-attachments/assets/600b55ac-750a-45ff-81a9-567a1fae437e)
 
@@ -38,4 +40,5 @@ La intención del experimento es validar la arquitectura TOBE propuesta para la 
 Tecnologías/Frameworks. Para la aplicación modernizada se usará Flask para exponer las funcionalidades de los microservicios, los cuales mantendrán usando Python. La base de datos se cambiará a PostgreSQL y el frontend mantendrá su estructura con PYQT5
 	
 Mapeos, ejemplos e infraestructura. A continuación, se muestra el mapeo de los componentes entre el sistema legado y el modernizado.
+
 ![Figura 4. Mapeo de los componentes entre el sistema legado y el modernizado.](https://github.com/user-attachments/assets/e9beec46-03a4-4172-b633-05fa98ef4670)
